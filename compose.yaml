@@ -1,0 +1,48 @@
+name: spb-metro-postgis
+services:
+  db:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_DB: metro
+      POSTGRES_PASSWORD: local-metro-demo
+      PGPORT: 55432
+    command: ["postgres", "-p", "55432"]
+    ports:
+      - "127.0.0.1:${METRO_DB_PORT:-55432}:55432"
+    volumes:
+      - metro_data:/var/lib/postgresql/data
+      - .:/work:ro
+      - ./scripts/init.sql:/docker-entrypoint-initdb.d/20-metro.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "PGPASSWORD=map-demo psql -h 127.0.0.1 -U reader -d metro -c 'SELECT id FROM project.coverage LIMIT 1' > /dev/null"]
+      interval: 3s
+      timeout: 4s
+      retries: 30
+  api:
+    build: ./api
+    environment:
+      PGHOST: db
+      PGPORT: 55432
+      PGDATABASE: metro
+      PGUSER: reader
+      PGPASSWORD: map-demo
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${METRO_API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 5s
+      timeout: 4s
+      retries: 5
+  cartography:
+    profiles: [export]
+    build: ./scripts
+    image: geo-cartography:local
+    network_mode: service:db
+    volumes:
+      - .:/work
+    command: ["sh", "-ec", "python3 scripts/map.py && python3 scripts/web.py && python3 scripts/report.py"]
+volumes:
+  metro_data:

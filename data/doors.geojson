@@ -1,0 +1,4901 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3175979,
+     59.9271933
+    ]
+   },
+   "properties": {
+    "osm_id": 92715802,
+    "name": "Садовая",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3211813,
+     59.8491008
+    ]
+   },
+   "properties": {
+    "osm_id": 255154184,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3114486,
+     59.9662687
+    ]
+   },
+   "properties": {
+    "osm_id": 268479754,
+    "name": "Петроградская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4127524,
+     59.9285351
+    ]
+   },
+   "properties": {
+    "osm_id": 291559503,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "9"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4131477,
+     59.9289947
+    ]
+   },
+   "properties": {
+    "osm_id": 291559504,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4128548,
+     59.929382
+    ]
+   },
+   "properties": {
+    "osm_id": 291559505,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.411869,
+     59.9295882
+    ]
+   },
+   "properties": {
+    "osm_id": 291559506,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4110971,
+     59.9294335
+    ]
+   },
+   "properties": {
+    "osm_id": 291559507,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4107019,
+     59.9289477
+    ]
+   },
+   "properties": {
+    "osm_id": 291559510,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.410973,
+     59.9285781
+    ]
+   },
+   "properties": {
+    "osm_id": 291560159,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4119161,
+     59.9283663
+    ]
+   },
+   "properties": {
+    "osm_id": 291560166,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4832161,
+     59.9072677
+    ]
+   },
+   "properties": {
+    "osm_id": 309943041,
+    "name": "Улица Дыбенко",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3852207,
+     59.9242023
+    ]
+   },
+   "properties": {
+    "osm_id": 315074823,
+    "name": "Площадь Александра Невского-1",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.383664,
+     59.9236734
+    ]
+   },
+   "properties": {
+    "osm_id": 316828146,
+    "name": "Площадь Александра Невского-2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3601577,
+     59.9316217
+    ]
+   },
+   "properties": {
+    "osm_id": 318455870,
+    "name": "Площадь Восстания",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3608521,
+     59.9315668
+    ]
+   },
+   "properties": {
+    "osm_id": 318455877,
+    "name": "Площадь Восстания",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2670167,
+     59.8516936
+    ]
+   },
+   "properties": {
+    "osm_id": 348147331,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2696748,
+     59.8516922
+    ]
+   },
+   "properties": {
+    "osm_id": 348147359,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2696915,
+     59.8520488
+    ]
+   },
+   "properties": {
+    "osm_id": 348147367,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2670263,
+     59.8520573
+    ]
+   },
+   "properties": {
+    "osm_id": 348147375,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3595223,
+     59.9445053
+    ]
+   },
+   "properties": {
+    "osm_id": 348148610,
+    "name": "Чернышевская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4183908,
+     60.0352274
+    ]
+   },
+   "properties": {
+    "osm_id": 348149695,
+    "name": "Гражданский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4426878,
+     60.0508696
+    ]
+   },
+   "properties": {
+    "osm_id": 348149970,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "18"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2923018,
+     59.9610394
+    ]
+   },
+   "properties": {
+    "osm_id": 353927287,
+    "name": "Чкаловская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3219624,
+     59.8495009
+    ]
+   },
+   "properties": {
+    "osm_id": 410853960,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3189413,
+     59.8791296
+    ]
+   },
+   "properties": {
+    "osm_id": 413927289,
+    "name": "Электросила",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4702143,
+     59.8650439
+    ]
+   },
+   "properties": {
+    "osm_id": 529634631,
+    "name": "Пролетарская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.275087,
+     59.9010505
+    ]
+   },
+   "properties": {
+    "osm_id": 643778761,
+    "name": "Нарвская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3211728,
+     59.8493404
+    ]
+   },
+   "properties": {
+    "osm_id": 648222971,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3219808,
+     59.8490765
+    ]
+   },
+   "properties": {
+    "osm_id": 648222973,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3208879,
+     59.8534653
+    ]
+   },
+   "properties": {
+    "osm_id": 648242362,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3209008,
+     59.8532332
+    ]
+   },
+   "properties": {
+    "osm_id": 648242364,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3217623,
+     59.8531401
+    ]
+   },
+   "properties": {
+    "osm_id": 648242366,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3217357,
+     59.8535704
+    ]
+   },
+   "properties": {
+    "osm_id": 648242369,
+    "name": "Московская",
+    "entrance": null,
+    "access": null,
+    "ref": "8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3490121,
+     59.833267
+    ]
+   },
+   "properties": {
+    "osm_id": 666934478,
+    "name": "Звёздная",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3342753,
+     60.0672604
+    ]
+   },
+   "properties": {
+    "osm_id": 667330261,
+    "name": "Парнас",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3216793,
+     60.0372407
+    ]
+   },
+   "properties": {
+    "osm_id": 667330910,
+    "name": "Озерки",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3179891,
+     59.8917404
+    ]
+   },
+   "properties": {
+    "osm_id": 667333214,
+    "name": "Московские ворота",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3189513,
+     59.8792441
+    ]
+   },
+   "properties": {
+    "osm_id": 674962986,
+    "name": "Электросила",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4124136,
+     59.928466
+    ]
+   },
+   "properties": {
+    "osm_id": 676789251,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4115779,
+     59.9295348
+    ]
+   },
+   "properties": {
+    "osm_id": 676789260,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4122046,
+     59.9284251
+    ]
+   },
+   "properties": {
+    "osm_id": 676789266,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4113691,
+     59.9294935
+    ]
+   },
+   "properties": {
+    "osm_id": 676789271,
+    "name": "Новочеркасская",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3599535,
+     59.9446874
+    ]
+   },
+   "properties": {
+    "osm_id": 697434055,
+    "name": "Чернышевская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3328384,
+     60.0513928
+    ]
+   },
+   "properties": {
+    "osm_id": 698657806,
+    "name": "Проспект Просвещения",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3324383,
+     60.0516336
+    ]
+   },
+   "properties": {
+    "osm_id": 698657807,
+    "name": "Проспект Просвещения",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3328442,
+     60.0515594
+    ]
+   },
+   "properties": {
+    "osm_id": 698657809,
+    "name": "Проспект Просвещения",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3203667,
+     59.9271707
+    ]
+   },
+   "properties": {
+    "osm_id": 763045997,
+    "name": "Сенная площадь",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3201853,
+     59.9270964
+    ]
+   },
+   "properties": {
+    "osm_id": 763045998,
+    "name": "Сенная площадь",
+    "entrance": "exit",
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5011895,
+     59.8306539
+    ]
+   },
+   "properties": {
+    "osm_id": 779123499,
+    "name": "Рыбацкое",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3300639,
+     59.9350242
+    ]
+   },
+   "properties": {
+    "osm_id": 808071410,
+    "name": "Невский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3309675,
+     59.9349141
+    ]
+   },
+   "properties": {
+    "osm_id": 808071481,
+    "name": "Невский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4390651,
+     59.9326802
+    ]
+   },
+   "properties": {
+    "osm_id": 836617905,
+    "name": "Ладожская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3479278,
+     59.9276459
+    ]
+   },
+   "properties": {
+    "osm_id": 836617908,
+    "name": "Владимирская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2906139,
+     59.9517826
+    ]
+   },
+   "properties": {
+    "osm_id": 846585665,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.291978,
+     59.9517026
+    ]
+   },
+   "properties": {
+    "osm_id": 846585667,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2911577,
+     59.9522576
+    ]
+   },
+   "properties": {
+    "osm_id": 846585677,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2916746,
+     59.9515798
+    ]
+   },
+   "properties": {
+    "osm_id": 846585678,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3179611,
+     59.926335
+    ]
+   },
+   "properties": {
+    "osm_id": 923969835,
+    "name": "Садовая",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.31858,
+     59.926595
+    ]
+   },
+   "properties": {
+    "osm_id": 923969862,
+    "name": "Садовая",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2535649,
+     59.8415212
+    ]
+   },
+   "properties": {
+    "osm_id": 924121813,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2504341,
+     59.8422108
+    ]
+   },
+   "properties": {
+    "osm_id": 924121819,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2498143,
+     59.842287
+    ]
+   },
+   "properties": {
+    "osm_id": 924121824,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2496805,
+     59.8418872
+    ]
+   },
+   "properties": {
+    "osm_id": 924121827,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2502611,
+     59.8418138
+    ]
+   },
+   "properties": {
+    "osm_id": 924121876,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2536154,
+     59.8417112
+    ]
+   },
+   "properties": {
+    "osm_id": 924121883,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2542959,
+     59.8416832
+    ]
+   },
+   "properties": {
+    "osm_id": 924121919,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2500351,
+     59.8420272
+    ]
+   },
+   "properties": {
+    "osm_id": 946973290,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.45775,
+     59.8485003
+    ]
+   },
+   "properties": {
+    "osm_id": 946973292,
+    "name": "Обухово",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3191637,
+     59.9562059
+    ]
+   },
+   "properties": {
+    "osm_id": 946973293,
+    "name": "Горьковская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3298203,
+     59.9203844
+    ]
+   },
+   "properties": {
+    "osm_id": 950308631,
+    "name": "Пушкинская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3295485,
+     59.9206996
+    ]
+   },
+   "properties": {
+    "osm_id": 950308633,
+    "name": "Пушкинская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3767261,
+     59.8302748
+    ]
+   },
+   "properties": {
+    "osm_id": 984967493,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2676328,
+     59.8498474
+    ]
+   },
+   "properties": {
+    "osm_id": 986528828,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2676277,
+     59.84954
+    ]
+   },
+   "properties": {
+    "osm_id": 986528830,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2689817,
+     59.8498467
+    ]
+   },
+   "properties": {
+    "osm_id": 986529360,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2689791,
+     59.84953
+    ]
+   },
+   "properties": {
+    "osm_id": 986529361,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3187181,
+     59.9563544
+    ]
+   },
+   "properties": {
+    "osm_id": 990212227,
+    "name": "Горьковская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3738089,
+     59.829742
+    ]
+   },
+   "properties": {
+    "osm_id": 1023996897,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3748914,
+     59.8299709
+    ]
+   },
+   "properties": {
+    "osm_id": 1023996938,
+    "name": "Купчино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3753019,
+     59.8292261
+    ]
+   },
+   "properties": {
+    "osm_id": 1023997003,
+    "name": "Купчино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3167762,
+     59.9268505
+    ]
+   },
+   "properties": {
+    "osm_id": 1043074280,
+    "name": "Садовая",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3619648,
+     59.9293603
+    ]
+   },
+   "properties": {
+    "osm_id": 1109163066,
+    "name": "Площадь Восстания - 2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3609937,
+     59.9292776
+    ]
+   },
+   "properties": {
+    "osm_id": 1109163125,
+    "name": "Площадь Восстания - 2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3551366,
+     59.9313858
+    ]
+   },
+   "properties": {
+    "osm_id": 1109163128,
+    "name": "Маяковская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3612121,
+     59.9298092
+    ]
+   },
+   "properties": {
+    "osm_id": 1109163132,
+    "name": null,
+    "entrance": "exit",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3609386,
+     59.9297896
+    ]
+   },
+   "properties": {
+    "osm_id": 1109163144,
+    "name": null,
+    "entrance": "exit",
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3355464,
+     59.9225347
+    ]
+   },
+   "properties": {
+    "osm_id": 1119799048,
+    "name": "Звенигородская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2965184,
+     60.0023103
+    ]
+   },
+   "properties": {
+    "osm_id": 1132515960,
+    "name": "Пионерская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3153893,
+     60.0165804
+    ]
+   },
+   "properties": {
+    "osm_id": 1138170140,
+    "name": "Удельная",
+    "entrance": "exit",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3157361,
+     60.0165621
+    ]
+   },
+   "properties": {
+    "osm_id": 1138170181,
+    "name": "Удельная",
+    "entrance": "exit",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.315639,
+     60.0168122
+    ]
+   },
+   "properties": {
+    "osm_id": 1138170258,
+    "name": "Удельная",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3153305,
+     60.0167318
+    ]
+   },
+   "properties": {
+    "osm_id": 1138170281,
+    "name": "Удельная",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4397028,
+     59.9324445
+    ]
+   },
+   "properties": {
+    "osm_id": 1172985005,
+    "name": "Ладожская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4388546,
+     59.932516
+    ]
+   },
+   "properties": {
+    "osm_id": 1172985008,
+    "name": "Ладожская",
+    "entrance": "exit",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4395217,
+     59.9323051
+    ]
+   },
+   "properties": {
+    "osm_id": 1179673927,
+    "name": "Ладожская",
+    "entrance": "exit",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3118374,
+     59.9662473
+    ]
+   },
+   "properties": {
+    "osm_id": 1206756228,
+    "name": null,
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3736602,
+     59.8300447
+    ]
+   },
+   "properties": {
+    "osm_id": 1377504176,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2584854,
+     60.0082429
+    ]
+   },
+   "properties": {
+    "osm_id": 1394248514,
+    "name": "Комендантский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2592304,
+     60.0084659
+    ]
+   },
+   "properties": {
+    "osm_id": 1394248520,
+    "name": "Комендантский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2580939,
+     60.0085694
+    ]
+   },
+   "properties": {
+    "osm_id": 1394248522,
+    "name": "Комендантский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2588357,
+     60.0087953
+    ]
+   },
+   "properties": {
+    "osm_id": 1394248524,
+    "name": "Комендантский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3479801,
+     59.971145
+    ]
+   },
+   "properties": {
+    "osm_id": 1397865571,
+    "name": "Выборгская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3486247,
+     59.9712379
+    ]
+   },
+   "properties": {
+    "osm_id": 1397865573,
+    "name": "Выборгская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3476197,
+     59.9711991
+    ]
+   },
+   "properties": {
+    "osm_id": 1426965001,
+    "name": "Выборгская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3482102,
+     59.9711788
+    ]
+   },
+   "properties": {
+    "osm_id": 1426979795,
+    "name": "Выборгская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3484158,
+     59.9712036
+    ]
+   },
+   "properties": {
+    "osm_id": 1426979796,
+    "name": "Выборгская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3471605,
+     59.9712138
+    ]
+   },
+   "properties": {
+    "osm_id": 1427002108,
+    "name": "Выборгская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4670319,
+     59.9196409
+    ]
+   },
+   "properties": {
+    "osm_id": 1479478805,
+    "name": "Проспект Большевиков",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3550987,
+     59.9585394
+    ]
+   },
+   "properties": {
+    "osm_id": 1508561575,
+    "name": "Площадь Ленина - 2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3479004,
+     59.9713084
+    ]
+   },
+   "properties": {
+    "osm_id": 1559513119,
+    "name": "Выборгская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3495178,
+     59.9143904
+    ]
+   },
+   "properties": {
+    "osm_id": 1645794192,
+    "name": "Обводный канал",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3011738,
+     59.9854357
+    ]
+   },
+   "properties": {
+    "osm_id": 1646568635,
+    "name": "Чёрная речка",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3007945,
+     59.9855993
+    ]
+   },
+   "properties": {
+    "osm_id": 1646568762,
+    "name": "Чёрная речка",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.385375,
+     59.9242358
+    ]
+   },
+   "properties": {
+    "osm_id": 1652691240,
+    "name": "Площадь Александра Невского-1",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2548193,
+     59.9895694
+    ]
+   },
+   "properties": {
+    "osm_id": 1669404531,
+    "name": "Старая Деревня",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2555645,
+     59.989591
+    ]
+   },
+   "properties": {
+    "osm_id": 1669404539,
+    "name": "Старая Деревня",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2963845,
+     60.0026646
+    ]
+   },
+   "properties": {
+    "osm_id": 1669412330,
+    "name": "Пионерская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2968938,
+     60.0024755
+    ]
+   },
+   "properties": {
+    "osm_id": 1669412333,
+    "name": "Пионерская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5024636,
+     59.8311269
+    ]
+   },
+   "properties": {
+    "osm_id": 1669544283,
+    "name": "Рыбацкое",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5017274,
+     59.8314041
+    ]
+   },
+   "properties": {
+    "osm_id": 1669544290,
+    "name": "Рыбацкое",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2542564,
+     59.8414934
+    ]
+   },
+   "properties": {
+    "osm_id": 1675662037,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3109772,
+     59.9661847
+    ]
+   },
+   "properties": {
+    "osm_id": 1720800873,
+    "name": "Петроградская",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3108472,
+     59.9663202
+    ]
+   },
+   "properties": {
+    "osm_id": 1720800885,
+    "name": "Петроградская",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2611952,
+     59.8672945
+    ]
+   },
+   "properties": {
+    "osm_id": 1735167407,
+    "name": "Автово",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2997962,
+     59.9074233
+    ]
+   },
+   "properties": {
+    "osm_id": 1735167424,
+    "name": "Балтийская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2745693,
+     59.9011136
+    ]
+   },
+   "properties": {
+    "osm_id": 1735167440,
+    "name": "Нарвская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3556161,
+     59.955603
+    ]
+   },
+   "properties": {
+    "osm_id": 1735235519,
+    "name": "Площадь Ленина - 1",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3343135,
+     60.0669836
+    ]
+   },
+   "properties": {
+    "osm_id": 1867199340,
+    "name": "Парнас",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3338593,
+     60.0670728
+    ]
+   },
+   "properties": {
+    "osm_id": 1867199348,
+    "name": "Парнас",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3771433,
+     59.8294022
+    ]
+   },
+   "properties": {
+    "osm_id": 1872851145,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3754186,
+     59.8293784
+    ]
+   },
+   "properties": {
+    "osm_id": 1876375517,
+    "name": "Купчино",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3759415,
+     59.8294043
+    ]
+   },
+   "properties": {
+    "osm_id": 1876375530,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3758536,
+     59.8297037
+    ]
+   },
+   "properties": {
+    "osm_id": 1876375548,
+    "name": "Купчино",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3751695,
+     59.8298793
+    ]
+   },
+   "properties": {
+    "osm_id": 1876375593,
+    "name": "Купчино",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3756485,
+     59.8299948
+    ]
+   },
+   "properties": {
+    "osm_id": 1876375617,
+    "name": "Купчино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2917982,
+     59.9610269
+    ]
+   },
+   "properties": {
+    "osm_id": 1933529453,
+    "name": "Чкаловская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4702967,
+     59.8650499
+    ]
+   },
+   "properties": {
+    "osm_id": 1984329786,
+    "name": "Пролетарская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.443647,
+     60.0504457
+    ]
+   },
+   "properties": {
+    "osm_id": 1998400860,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.443837,
+     60.0507324
+    ]
+   },
+   "properties": {
+    "osm_id": 2000192742,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3475977,
+     59.9710908
+    ]
+   },
+   "properties": {
+    "osm_id": 2036840003,
+    "name": "Выборгская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3662014,
+     59.9995967
+    ]
+   },
+   "properties": {
+    "osm_id": 2036851521,
+    "name": "Площадь Мужества",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3961931,
+     60.0128369
+    ]
+   },
+   "properties": {
+    "osm_id": 2036865230,
+    "name": "Академическая",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4184198,
+     60.0349041
+    ]
+   },
+   "properties": {
+    "osm_id": 2036899265,
+    "name": "Гражданский проспект",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2784374,
+     59.9426599
+    ]
+   },
+   "properties": {
+    "osm_id": 2045866983,
+    "name": "Василеостровская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2781465,
+     59.9427223
+    ]
+   },
+   "properties": {
+    "osm_id": 2045866996,
+    "name": "Василеостровская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3179843,
+     59.8918008
+    ]
+   },
+   "properties": {
+    "osm_id": 2050324059,
+    "name": "Московские ворота",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2585973,
+     60.0085291
+    ]
+   },
+   "properties": {
+    "osm_id": 2050425920,
+    "name": "Комендантский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2585015,
+     60.0085202
+    ]
+   },
+   "properties": {
+    "osm_id": 2050425928,
+    "name": "Комендантский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2586302,
+     60.0085379
+    ]
+   },
+   "properties": {
+    "osm_id": 2050425933,
+    "name": "Комендантский проспект",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3179886,
+     59.9269104
+    ]
+   },
+   "properties": {
+    "osm_id": 2056804599,
+    "name": "Садовая",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3707461,
+     60.0087677
+    ]
+   },
+   "properties": {
+    "osm_id": 2061520399,
+    "name": "Политехническая",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3705449,
+     60.0089749
+    ]
+   },
+   "properties": {
+    "osm_id": 2061520416,
+    "name": "Политехническая",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4420862,
+     59.8774376
+    ]
+   },
+   "properties": {
+    "osm_id": 2079490033,
+    "name": "Ломоносовская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4418444,
+     59.8771712
+    ]
+   },
+   "properties": {
+    "osm_id": 2079490041,
+    "name": "Ломоносовская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3495354,
+     59.9148097
+    ]
+   },
+   "properties": {
+    "osm_id": 2080773618,
+    "name": "Обводный канал",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3359557,
+     59.9222044
+    ]
+   },
+   "properties": {
+    "osm_id": 2082688582,
+    "name": "Звенигородская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3692821,
+     59.8842604
+    ]
+   },
+   "properties": {
+    "osm_id": 2087808191,
+    "name": "Бухарестская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3792179,
+     59.8704619
+    ]
+   },
+   "properties": {
+    "osm_id": 2087808197,
+    "name": "Международная",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3791277,
+     59.8704303
+    ]
+   },
+   "properties": {
+    "osm_id": 2087808212,
+    "name": "Международная",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3691167,
+     59.8841929
+    ]
+   },
+   "properties": {
+    "osm_id": 2087808237,
+    "name": "Бухарестская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2615495,
+     59.8796705
+    ]
+   },
+   "properties": {
+    "osm_id": 2112794338,
+    "name": "Кировский завод",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2617407,
+     59.8798717
+    ]
+   },
+   "properties": {
+    "osm_id": 2112794353,
+    "name": "Кировский завод",
+    "entrance": "exit",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.299056,
+     59.9070882
+    ]
+   },
+   "properties": {
+    "osm_id": 2112824099,
+    "name": "Балтийская",
+    "entrance": "exit",
+    "access": "customers",
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3222927,
+     59.853025
+    ]
+   },
+   "properties": {
+    "osm_id": 2124487499,
+    "name": "Московская",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3224609,
+     59.8497725
+    ]
+   },
+   "properties": {
+    "osm_id": 2124487500,
+    "name": "Московская",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4111766,
+     59.9288126
+    ]
+   },
+   "properties": {
+    "osm_id": 2302967363,
+    "name": "Новочеркасская",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2540198,
+     59.8418805
+    ]
+   },
+   "properties": {
+    "osm_id": 2302983941,
+    "name": "Проспект Ветеранов",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.26839,
+     59.8516314
+    ]
+   },
+   "properties": {
+    "osm_id": 2303004112,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.268386,
+     59.8497147
+    ]
+   },
+   "properties": {
+    "osm_id": 2303004120,
+    "name": "Ленинский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.319907,
+     59.9269738
+    ]
+   },
+   "properties": {
+    "osm_id": 2526495851,
+    "name": "Спасская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3194556,
+     59.9267843
+    ]
+   },
+   "properties": {
+    "osm_id": 2526495862,
+    "name": "Спасская",
+    "entrance": "exit",
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4236623,
+     59.8965384
+    ]
+   },
+   "properties": {
+    "osm_id": 2856638101,
+    "name": "Елизаровская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4237947,
+     59.896585
+    ]
+   },
+   "properties": {
+    "osm_id": 2856638108,
+    "name": "Елизаровская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3327701,
+     60.0512998
+    ]
+   },
+   "properties": {
+    "osm_id": 3057821555,
+    "name": "Проспект Просвещения",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2993809,
+     59.9074031
+    ]
+   },
+   "properties": {
+    "osm_id": 3090777561,
+    "name": "Балтийская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3440494,
+     59.9849194
+    ]
+   },
+   "properties": {
+    "osm_id": 3543391970,
+    "name": "Лесная",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3444558,
+     59.9847573
+    ]
+   },
+   "properties": {
+    "osm_id": 3543391971,
+    "name": "Лесная",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2840587,
+     59.9474793
+    ]
+   },
+   "properties": {
+    "osm_id": 3566607199,
+    "name": "Спортивная",
+    "entrance": "yes",
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2848655,
+     59.9478367
+    ]
+   },
+   "properties": {
+    "osm_id": 3566607212,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2344226,
+     59.9485254
+    ]
+   },
+   "properties": {
+    "osm_id": 3870045073,
+    "name": "Приморская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2344369,
+     59.9485494
+    ]
+   },
+   "properties": {
+    "osm_id": 3870045075,
+    "name": "Приморская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2345074,
+     59.9485843
+    ]
+   },
+   "properties": {
+    "osm_id": 3870045077,
+    "name": "Приморская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3547858,
+     59.9315835
+    ]
+   },
+   "properties": {
+    "osm_id": 4060185664,
+    "name": "Маяковская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3184388,
+     59.9162564
+    ]
+   },
+   "properties": {
+    "osm_id": 4189482911,
+    "name": "Технологический институт",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.31875,
+     59.9166416
+    ]
+   },
+   "properties": {
+    "osm_id": 4189482980,
+    "name": "Технологический институт",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4669363,
+     59.9196162
+    ]
+   },
+   "properties": {
+    "osm_id": 4222817895,
+    "name": "Проспект Большевиков",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3175941,
+     59.9061758
+    ]
+   },
+   "properties": {
+    "osm_id": 4271098476,
+    "name": null,
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2593129,
+     59.9716552
+    ]
+   },
+   "properties": {
+    "osm_id": 4486084294,
+    "name": "Крестовский остров",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2595924,
+     59.971888
+    ]
+   },
+   "properties": {
+    "osm_id": 4486084318,
+    "name": "Крестовский остров",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4425399,
+     60.0506475
+    ]
+   },
+   "properties": {
+    "osm_id": 4632523924,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "17"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.443485,
+     60.05049
+    ]
+   },
+   "properties": {
+    "osm_id": 4902889734,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3550643,
+     59.9207421
+    ]
+   },
+   "properties": {
+    "osm_id": 4976198540,
+    "name": "Лиговский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3554734,
+     59.9209143
+    ]
+   },
+   "properties": {
+    "osm_id": 4976198549,
+    "name": "Лиговский проспект",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4413923,
+     60.0499152
+    ]
+   },
+   "properties": {
+    "osm_id": 5308431777,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "9"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3485946,
+     59.9276292
+    ]
+   },
+   "properties": {
+    "osm_id": 5369186809,
+    "name": "Владимирская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3471105,
+     59.970894
+    ]
+   },
+   "properties": {
+    "osm_id": 5385958208,
+    "name": "Выборгская",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3560207,
+     59.9555449
+    ]
+   },
+   "properties": {
+    "osm_id": 5385960939,
+    "name": "Площадь Ленина",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3150628,
+     59.9360683
+    ]
+   },
+   "properties": {
+    "osm_id": 5464314991,
+    "name": "Адмиралтейская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3151109,
+     59.9360348
+    ]
+   },
+   "properties": {
+    "osm_id": 5464314995,
+    "name": "Адмиралтейская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3150036,
+     59.9361108
+    ]
+   },
+   "properties": {
+    "osm_id": 5464315008,
+    "name": "Адмиралтейская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3962358,
+     60.0127824
+    ]
+   },
+   "properties": {
+    "osm_id": 5590554594,
+    "name": "Академическая",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3213857,
+     60.0372985
+    ]
+   },
+   "properties": {
+    "osm_id": 5592112206,
+    "name": "Озерки",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3113526,
+     59.9663725
+    ]
+   },
+   "properties": {
+    "osm_id": 5599406490,
+    "name": "Петроградская",
+    "entrance": "exit",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3492943,
+     59.8333998
+    ]
+   },
+   "properties": {
+    "osm_id": 5600853608,
+    "name": "Звёздная",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3338197,
+     59.9340652
+    ]
+   },
+   "properties": {
+    "osm_id": 5628361759,
+    "name": "Гостиный двор",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3337069,
+     59.9340789
+    ]
+   },
+   "properties": {
+    "osm_id": 5628361760,
+    "name": "Гостиный двор",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3331862,
+     59.9336419
+    ]
+   },
+   "properties": {
+    "osm_id": 5628361778,
+    "name": "Гостиный двор",
+    "entrance": "yes",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2119289,
+     59.9727198
+    ]
+   },
+   "properties": {
+    "osm_id": 5638408166,
+    "name": "Зенит",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2118726,
+     59.9712407
+    ]
+   },
+   "properties": {
+    "osm_id": 5638408167,
+    "name": "Зенит",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2030798,
+     59.9882711
+    ]
+   },
+   "properties": {
+    "osm_id": 5647636715,
+    "name": "Беговая",
+    "entrance": "yes",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2022842,
+     59.9883671
+    ]
+   },
+   "properties": {
+    "osm_id": 5647636717,
+    "name": "Беговая",
+    "entrance": "yes",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2117409,
+     59.9712421
+    ]
+   },
+   "properties": {
+    "osm_id": 5654335817,
+    "name": "Зенит",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2119709,
+     59.9712396
+    ]
+   },
+   "properties": {
+    "osm_id": 5654336034,
+    "name": "Зенит",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2117922,
+     59.9727216
+    ]
+   },
+   "properties": {
+    "osm_id": 5654336065,
+    "name": "Зенит",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2120521,
+     59.9727182
+    ]
+   },
+   "properties": {
+    "osm_id": 5654336086,
+    "name": "Зенит",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4574315,
+     59.8486931
+    ]
+   },
+   "properties": {
+    "osm_id": 5658583219,
+    "name": "Обухово",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3750414,
+     59.8292716
+    ]
+   },
+   "properties": {
+    "osm_id": 5673275176,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3751743,
+     59.8290029
+    ]
+   },
+   "properties": {
+    "osm_id": 5673275179,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4421097,
+     60.0499607
+    ]
+   },
+   "properties": {
+    "osm_id": 5710601269,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4420029,
+     60.0498025
+    ]
+   },
+   "properties": {
+    "osm_id": 5710601270,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4425326,
+     60.0497134
+    ]
+   },
+   "properties": {
+    "osm_id": 5710720131,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4426505,
+     60.0498981
+    ]
+   },
+   "properties": {
+    "osm_id": 5710720132,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4430286,
+     60.0498285
+    ]
+   },
+   "properties": {
+    "osm_id": 5710928628,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2834599,
+     59.9476758
+    ]
+   },
+   "properties": {
+    "osm_id": 5927391593,
+    "name": "Спортивная",
+    "entrance": "yes",
+    "access": null,
+    "ref": "7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2839348,
+     59.948171
+    ]
+   },
+   "properties": {
+    "osm_id": 5930135058,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "9"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2832326,
+     59.948295
+    ]
+   },
+   "properties": {
+    "osm_id": 5930135059,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3269095,
+     59.9355228
+    ]
+   },
+   "properties": {
+    "osm_id": 6190780850,
+    "name": "Гостиный двор",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.327091,
+     59.9354984
+    ]
+   },
+   "properties": {
+    "osm_id": 6190780853,
+    "name": "Невский проспект",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.383724,
+     59.9236282
+    ]
+   },
+   "properties": {
+    "osm_id": 6209016215,
+    "name": "Площадь Александра Невского-2",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3745999,
+     59.8301496
+    ]
+   },
+   "properties": {
+    "osm_id": 6245793165,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3747385,
+     59.8298712
+    ]
+   },
+   "properties": {
+    "osm_id": 6245793166,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3575333,
+     59.8962727
+    ]
+   },
+   "properties": {
+    "osm_id": 6534342079,
+    "name": "Волковская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3935207,
+     59.8585549
+    ]
+   },
+   "properties": {
+    "osm_id": 6766180439,
+    "name": "Проспект Славы",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3926427,
+     59.8583286
+    ]
+   },
+   "properties": {
+    "osm_id": 6766180440,
+    "name": "Проспект Славы",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3961319,
+     59.8548997
+    ]
+   },
+   "properties": {
+    "osm_id": 6766180454,
+    "name": "Проспект Славы",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3978235,
+     59.8543509
+    ]
+   },
+   "properties": {
+    "osm_id": 6766180459,
+    "name": "Проспект Славы",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3573389,
+     59.8962673
+    ]
+   },
+   "properties": {
+    "osm_id": 6800533565,
+    "name": "Волковская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4116579,
+     59.839319
+    ]
+   },
+   "properties": {
+    "osm_id": 6851511621,
+    "name": "Дунайская-2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4109043,
+     59.8393796
+    ]
+   },
+   "properties": {
+    "osm_id": 6851511626,
+    "name": "Дунайская",
+    "entrance": null,
+    "access": "no",
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4121685,
+     59.8389109
+    ]
+   },
+   "properties": {
+    "osm_id": 6851511629,
+    "name": "Дунайская",
+    "entrance": "yes",
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4103347,
+     59.8406244
+    ]
+   },
+   "properties": {
+    "osm_id": 6851511631,
+    "name": "Дунайская-1",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4099328,
+     59.8403365
+    ]
+   },
+   "properties": {
+    "osm_id": 6851511640,
+    "name": "Дунайская",
+    "entrance": null,
+    "access": "no",
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4099288,
+     59.8411271
+    ]
+   },
+   "properties": {
+    "osm_id": 6851511643,
+    "name": "Дунайская",
+    "entrance": "yes",
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4325323,
+     59.8201577
+    ]
+   },
+   "properties": {
+    "osm_id": 6851538145,
+    "name": "Шушары",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4328088,
+     59.8198847
+    ]
+   },
+   "properties": {
+    "osm_id": 6851538146,
+    "name": "Шушары",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4321913,
+     59.8198972
+    ]
+   },
+   "properties": {
+    "osm_id": 6851538164,
+    "name": "Шушары",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3343895,
+     60.0671366
+    ]
+   },
+   "properties": {
+    "osm_id": 7015402089,
+    "name": "Парнас",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3463389,
+     59.9282598
+    ]
+   },
+   "properties": {
+    "osm_id": 7473625772,
+    "name": "Достоевская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3463244,
+     59.9282275
+    ]
+   },
+   "properties": {
+    "osm_id": 7473625773,
+    "name": "Достоевская",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.443109,
+     60.049623
+    ]
+   },
+   "properties": {
+    "osm_id": 7820107528,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2919063,
+     59.9520495
+    ]
+   },
+   "properties": {
+    "osm_id": 8611538005,
+    "name": "Спортивная",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3306897,
+     59.9345848
+    ]
+   },
+   "properties": {
+    "osm_id": 9177013551,
+    "name": "Невский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3298741,
+     59.9346853
+    ]
+   },
+   "properties": {
+    "osm_id": 9177013556,
+    "name": "Невский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4994488,
+     59.830947
+    ]
+   },
+   "properties": {
+    "osm_id": 9276379764,
+    "name": "Рыбацкое",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5007693,
+     59.8304583
+    ]
+   },
+   "properties": {
+    "osm_id": 9276379768,
+    "name": "Рыбацкое",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5011121,
+     59.8303368
+    ]
+   },
+   "properties": {
+    "osm_id": 9276379771,
+    "name": "Рыбацкое",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4433017,
+     60.0499103
+    ]
+   },
+   "properties": {
+    "osm_id": 9606202763,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2833569,
+     59.9480079
+    ]
+   },
+   "properties": {
+    "osm_id": 9906539695,
+    "name": "Спортивная-2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2912293,
+     59.9518359
+    ]
+   },
+   "properties": {
+    "osm_id": 9906539696,
+    "name": "Спортивная-1",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3765012,
+     59.8296177
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937637,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3767589,
+     59.8291136
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937638,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3764231,
+     59.8290674
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937644,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3761709,
+     59.829569
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937645,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3759978,
+     59.8299366
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937651,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3757592,
+     59.8304151
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937652,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3760787,
+     59.8304683
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937658,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3763247,
+     59.8299799
+    ]
+   },
+   "properties": {
+    "osm_id": 10230937659,
+    "name": "Купчино",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2608207,
+     59.9323116
+    ]
+   },
+   "properties": {
+    "osm_id": 12456266888,
+    "name": "Горный институт",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2614147,
+     59.9326504
+    ]
+   },
+   "properties": {
+    "osm_id": 12456266895,
+    "name": "Горный институт",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2654784,
+     59.8790284
+    ]
+   },
+   "properties": {
+    "osm_id": 13411468484,
+    "name": "Путиловская",
+    "entrance": "yes",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2652585,
+     59.8791079
+    ]
+   },
+   "properties": {
+    "osm_id": 13411468486,
+    "name": "Путиловская",
+    "entrance": "exit",
+    "access": null,
+    "ref": "2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2302284,
+     59.858936
+    ]
+   },
+   "properties": {
+    "osm_id": 13411582202,
+    "name": "Юго-Западная",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2306554,
+     59.8590384
+    ]
+   },
+   "properties": {
+    "osm_id": 13411582203,
+    "name": "Юго-Западная",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4418025,
+     60.050332
+    ]
+   },
+   "properties": {
+    "osm_id": 13749707751,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "9"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4420377,
+     60.0507099
+    ]
+   },
+   "properties": {
+    "osm_id": 13749708765,
+    "name": "Девяткино",
+    "entrance": null,
+    "access": null,
+    "ref": "19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.354557,
+     59.9586322
+    ]
+   },
+   "properties": {
+    "osm_id": 13750116480,
+    "name": "Площадь Ленина",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4829694,
+     59.9074933
+    ]
+   },
+   "properties": {
+    "osm_id": 13754692695,
+    "name": "Улица Дыбенко",
+    "entrance": "exit",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5017131,
+     59.8316869
+    ]
+   },
+   "properties": {
+    "osm_id": 13754812530,
+    "name": "Рыбацкое",
+    "entrance": null,
+    "access": null,
+    "ref": "3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4430426,
+     60.0505711
+    ]
+   },
+   "properties": {
+    "osm_id": 13985117104,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.4431933,
+     60.0507955
+    ]
+   },
+   "properties": {
+    "osm_id": 13985117105,
+    "name": "Девяткино",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3689709,
+     59.8839676
+    ]
+   },
+   "properties": {
+    "osm_id": 13985891490,
+    "name": "Бухарестская",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3852895,
+     59.9244681
+    ]
+   },
+   "properties": {
+    "osm_id": 13991771214,
+    "name": "Площадь Александра Невского-1",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5004596,
+     59.8305728
+    ]
+   },
+   "properties": {
+    "osm_id": 14145164713,
+    "name": "Рыбацкое",
+    "entrance": "entrance",
+    "access": null,
+    "ref": "4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3973518,
+     59.8548135
+    ]
+   },
+   "properties": {
+    "osm_id": 14301552070,
+    "name": "Проспект Славы-2",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3938578,
+     59.8582188
+    ]
+   },
+   "properties": {
+    "osm_id": 14301552071,
+    "name": "Проспект Славы-1",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.311298,
+     59.9662887
+    ]
+   },
+   "properties": {
+    "osm_id": 14405561381,
+    "name": "Петроградская",
+    "entrance": "entrance",
+    "access": null,
+    "ref": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3298377,
+     59.9343202
+    ]
+   },
+   "properties": {
+    "osm_id": 14405732870,
+    "name": "Невский проспект",
+    "entrance": null,
+    "access": null,
+    "ref": null
+   }
+  }
+ ]
+}

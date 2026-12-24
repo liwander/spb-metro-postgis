@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Санкт-Петербург · Метро в радиусе 1 км</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15364a;background:#edf1f3;font:14px/1.45 "Segoe UI",sans-serif}main{display:flex;height:100dvh}aside{width:326px;background:white;padding:25px 22px;overflow:auto;z-index:1;box-shadow:1px 0 12px #16394e18}h1{font-size:25px;line-height:1.16;letter-spacing:-.7px;margin:6px 0 15px}small,.hint{font-size:12px;color:#516b78}header{font-weight:700;color:#087974;font-size:11px;letter-spacing:1.6px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #d5e0e5;border-radius:7px;padding:7px 10px}button:hover{background:#e5f6f3}input[type=search]{width:100%;padding:11px 12px;border:1px solid #aec3cb;border-radius:8px}#searchbox{position:relative}#matches{position:absolute;background:white;max-height:42vh;overflow:auto;z-index:3;box-shadow:0 6px 12px #12314822;width:100%}#matches button{width:100%;border:0;border-bottom:1px solid #dde7ea;text-align:left;border-radius:0}#matches small{display:block}
+#info{margin:14px 0;padding:14px;background:#eff7f6;border-radius:9px;overflow-wrap:anywhere}#info h2{margin:0 0 3px;color:#066f69;line-height:1.18;font-size:20px}#info p{margin:6px 0 0}#info a,footer a{color:#126574}#info button{float:right;padding:0 6px}label{display:flex;align-items:center;gap:8px;cursor:pointer;padding:5px 0}label i{width:12px;height:12px;border-radius:3px;box-shadow:inset 0 0 0 1px #13456324}label input{margin:0 0 0 auto;accent-color:#007d78;width:16px;height:16px}summary{cursor:pointer;font-weight:650;margin-bottom:6px}#districts button{width:100%;display:flex;justify-content:space-between;margin:5px 0;font-size:13px}#districts b{color:#006e70}hr{border:0;border-top:1px solid #dce5e7;margin:15px 0}
+section{position:relative;flex:1;min-width:0}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}nav{position:absolute;right:15px;top:15px;display:grid;gap:5px}nav button{width:40px;height:40px;font-size:20px;box-shadow:0 2px 6px #173a4a10}footer{position:absolute;bottom:0;right:0;background:#ffffffec;font-size:11px;padding:3px 8px}#scale{position:absolute;bottom:24px;left:15px;text-align:center;border:2px solid #173b4c;border-top:0;font-size:11px;background:#ffffffdb;pointer-events:none}#error{position:absolute;top:45%;left:10%;background:white;padding:15px}#error:empty{display:none}
+@media(max-width:720px){main{flex-direction:column}aside{width:100%;padding:10px 15px;max-height:38dvh}h1{font-size:19px;margin:2px 0 7px}#info{margin:6px 0;padding:9px}#matches{position:relative;max-height:18dvh}footer{font-size:10px}#info h2{font-size:17px}}
+#demo{width:100%;margin:0 0 15px;background:#113e52;color:white;font-weight:600;border:0;padding:10px}
+#demo:hover{background:#086e70}
+#info .metric{margin:11px 0;padding-left:9px;border-left:4px solid #244cbb}
+#info .direct{border-left:4px dashed #ac3d1a}
+.metric b,.metric span{display:block}.metric b{font-size:15px}
+#info button.fit{float:none;background:#fff;margin:6px 6px 8px 0;padding:6px 10px}
+#info a{font-size:12px}#info small{display:block;margin:7px 0}
+</style>
+<main><aside><header>САНКТ-ПЕТЕРБУРГ</header><h1>Метро в радиусе 1 км</h1>
+<div id="searchbox"><input id="q" aria-label="Поиск по карте" type="search" placeholder="Станция, улица, адрес или музей"><div id="matches"></div></div>
+<div id="info"></div>
+<button id="demo">Сравнить пути от «Авроры» →</button>
+<details open><summary>Слои карты</summary><div id="layers"></div></details>
+<p class="hint">Приблизьте карту, чтобы увидеть здания, подписи улиц и отдельные объекты. Нажмите на объект для просмотра сведений.</p>
+<hr><b>Доля площади в радиусе 1 км</b><div id="districts"></div>
+<p class="hint">* Название «Фрунзенская» определено по расположению. Работа входов не проверена. Заливка показывает радиус по прямой. Для выбранного объекта с маршрутом синяя линия показывает расчётный путь по сети OSM.</p>
+</aside>
+<section><canvas id="map" aria-label="Карта четырёх районов Санкт-Петербурга" tabindex="0"></canvas>
+<nav><button id="plus" title="Приблизить">+</button><button id="minus" title="Отдалить">−</button><button id="home" title="Все районы">⌂</button></nav>
+<div id="scale"></div><footer>19.12.2026 · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Участники OpenStreetMap</a> · BBBike · ODbL</footer><div id="error">Загрузка слоёв…</div></section></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), canvas=$('map'), ctx=canvas.getContext('2d');
+const config={
+  metro:['Входы и названия станций','#ad351d'],coverage:['До 1 км от метро','#79d5c2'],
+  water:['Реки и каналы','#94cbed'],park:['Парки и сады','#a7cd82'],
+  road:['Улицы и мосты','#fdfdfc'],building:['Здания','#dbcdc0'],poi:['Городские объекты','#805095']
+};
+const types={museum:'Музей',attraction:'Достопримечательность',theatre:'Театр',cinema:'Кинотеатр',gallery:'Галерея',hospital:'Больница',clinic:'Клиника',library:'Библиотека',school:'Школа',kindergarten:'Детский сад',college:'Колледж',university:'Вуз',pharmacy:'Аптека',cafe:'Кафе',restaurant:'Ресторан',supermarket:'Супермаркет',mall:'Торговый центр',viewpoint:'Смотровая площадка'};
+const groups={district:[]}, switches={}, major=new Set(['motorway','primary','secondary','trunk','tertiary']);
+let w,h,cx=349000,cy=6647900,z=0,chosen=null,visible=[],index=[],pending=false;
+const minZoom=()=>Math.min(w/15100,h/12600);
+const sx=x=>(x-cx)*z+w/2, sy=y=>(cy-y)*z+h/2;
+function schedule(){if(!pending)requestAnimationFrame(()=>{pending=false;draw()});pending=true}
+function home(){cx=349000;cy=6647900;z=minZoom();select(null);schedule()}
+function zoom(f,x=w/2,y=h/2){
+ const prev=z;z=Math.max(minZoom()*.75,Math.min(5,z*f));
+ cx+=(x-w/2)*(1/prev-1/z);cy-=(y-h/2)*(1/prev-1/z);schedule()
+}
+function resize(){
+ const fit=!z||z<=minZoom()*1.01;
+ w=canvas.clientWidth;h=canvas.clientHeight;
+ canvas.width=w*devicePixelRatio;canvas.height=h*devicePixelRatio;
+ if(fit)z=minZoom();schedule()
+}
+function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+function initLayers(){
+ for(const [id,[title,color]] of Object.entries(config)){
+  groups[id]=[];const row=add($('layers'),'label','');add(row,'i','').style.background=color;
+  add(row,'span',title);const check=add(row,'input','');check.type='checkbox';check.checked=true;
+  check.onchange=()=>{if(chosen?.kind===id&&!check.checked)select(null);schedule()};switches[id]=check
+ }
+}
+function prepare([kind,sub,name,addr,key,geom]){
+ const point=kind==='metro'||kind==='poi', path=point?null:new Path2D();
+ let l=Infinity,r=-Infinity,b=Infinity,t=-Infinity;
+ if(point){[l,b]=geom;r=l;t=b}
+ else for(const ring of kind==='road'?[geom]:geom.flat()){
+  ring.forEach(([x,y],i)=>{if(i)path.lineTo(x,y);else path.moveTo(x,y);
+   l=Math.min(l,x);r=Math.max(r,x);b=Math.min(b,y);t=Math.max(t,y)});
+  if(kind!=='road')path.closePath()
+ }
+ const cat=kind==='district'?'Район':kind==='metro'?'Метро':types[sub]||({building:'Здание',road:'Улица',water:'Водоём',park:'Парк'})[kind]||'';
+ const item={kind,sub,name,addr,key,path,l,r,b,t,x:(l+r)/2,y:(b+t)/2,cat};
+ groups[kind].push(item);
+ if((name||addr)&&kind!=='district')index.push(item)
+}
+const norm=v=>v.toLowerCase().replaceAll('ё','е').replace(/[,.-]/g,' ');
+function search(){
+ const term=norm($('q').value.trim());$('matches').replaceChildren();if(!term)return;
+ const seen=new Set();
+ const hits=index.filter(a=>term.split(/\s+/).every(t=>a.search.includes(t)))
+  .sort((a,b)=>a.rank-b.rank||a.name.length-b.name.length);
+ for(const a of hits){
+  const k=[a.kind,a.name,a.addr].join('|');if(seen.has(k))continue;seen.add(k);
+  const el=add($('matches'),'button',a.name||a.addr);
+  add(el,'small',a.cat+(a.addr&&a.name?(a.kind==='metro'?' · вход № ':' · ')+a.addr:''));
+  el.onclick=()=>{focusOn(a);$('matches').replaceChildren();$('q').value=''};
+  if(seen.size===8)break
+ }
+ if(!seen.size)add($('matches'),'button','Ничего не найдено')
+}
+function focusOn(a){
+ if(switches[a.kind])switches[a.kind].checked=true;
+ cx=a.x;cy=a.y;z=a.kind==='district'?Math.min(w/(a.r-a.l+600),h/(a.t-a.b+600)):Math.max(.65,minZoom()*4);
+ select(a);if(a.route?.[5])fitRoute(a);schedule()
+}
+function fitRoute(a){
+ const pts=[a.route[4],...a.route[5]], xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+ const l=Math.min(...xs),r=Math.max(...xs),b=Math.min(...ys),t=Math.max(...ys);
+ cx=(l+r)/2;cy=(b+t)/2;
+ z=Math.min(1.25,w/(r-l+180)*.78,h/(t-b+180)*.78);schedule()
+}
+function compare(info,a){
+ const [directName,directM,walkName,walkM]=a.route;
+ function metric(title,station,distance,cls){
+  const row=add(info,'div','');row.className='metric '+cls;
+  add(row,'b',title+' · '+distance.toLocaleString('ru')+' м');
+  add(row,'span','м. «'+station+'»')
+ }
+ metric('По прямой',directName,directM,'direct');
+ if(walkM===null){
+  add(info,'small','Маршрут по сети не найден. Точка исключена из сравнения.');return
+ }
+ metric('По сети',walkName,walkM,'walk');
+ add(info,'small','Около '+Math.round(walkM/80)+' мин при 4,8 км/ч. Расчёт по OSM без ожидания на переходах.');
+ const fit=add(info,'button','Весь путь');fit.className='fit';fit.onclick=()=>fitRoute(a)
+}
+function select(a){
+ chosen=a;const info=$('info');info.replaceChildren();
+ $('demo').hidden=a?.key==='r3272566';
+ if(!a){add(info,'h2','__PCT__ %');add(info,'p','площади четырёх районов в пределах 1 км по прямой от входа в метро.');return}
+ const close=add(info,'button','×');close.onclick=()=>{select(null);schedule()};
+ add(info,'h2',a.name||a.addr||a.cat);
+ let desc=a.cat;
+ if(a.kind==='metro'){
+  if(a.addr)desc+=' · вход № '+a.addr;
+  if(a.sub==='inferred')desc+=' · название по расположению'
+ }else if(a.kind==='district')desc=a.sub.replace('.',',')+' % площади в зоне · входов внутри: '+a.addr;
+ else if(a.addr&&a.name)desc+=' · '+a.addr;
+ add(info,'p',desc);
+ if(a.route)compare(info,a);
+ else if(a.kind==='poi'||a.kind==='building'){
+  const dist=p=>Math.hypot(a.x-p.x,a.y-p.y);
+  const nearest=groups.metro.reduce((p,q)=>dist(p)<dist(q)?p:q);
+  add(info,'p','Ближайший из показанных входов — «'+nearest.name+'», около '+Math.round(dist(nearest))+' м по прямой.');
+ }
+ if(a.key){const link=add(info,'a','Объект в OSM ↗');link.href='https://www.openstreetmap.org/'+({n:'node',w:'way',r:'relation'})[a.key[0]]+'/'+a.key.slice(1);link.target='_blank';link.rel='noopener'}
+}
+function draw(){
+ if(!groups.metro||!z)return;
+ const p=devicePixelRatio, screen=()=>ctx.setTransform(p,0,0,p,0,0);
+ const world=()=>ctx.setTransform(p*z,0,0,-p*z,p*sx(0),p*sy(0));
+ screen();ctx.fillStyle='#f4f5f2';ctx.fillRect(0,0,w,h);visible=[];const labels=[],boxes=[];
+ function label(a,text,size,color,bold=false,center=false){
+  if(!text)return;ctx.font=(bold?'650 ':'')+size+'px Segoe UI, sans-serif';
+  let x=sx(a.x),y=sy(a.y),len=ctx.measureText(text).width;
+  for(const [dx,dy] of center?[[-len/2,0]]:[[7,-8],[7,10],[-len-7,-9],[-len-7,10],[-len/2,-19],[-len/2,20]]){
+   const l=x+dx,t=y+dy-size/2,r=l+len,b=t+size;
+   if(l<3||r>w-3||t<3||b>h-3||boxes.some(q=>q[0]<r+4&&q[2]>l-4&&q[1]<b+3&&q[3]>t-3))continue;
+   boxes.push([l,t,r,b]);ctx.textBaseline='middle';ctx.lineWidth=3.5;ctx.strokeStyle='#ffffffed';ctx.fillStyle=color;
+   ctx.strokeText(text,l,t+size/2);ctx.fillText(text,l,t+size/2);break
+  }
+ }
+ const inView=a=>sx(a.l)<w+12&&sx(a.r)>-12&&sy(a.t)<h+12&&sy(a.b)>-12;
+ world();ctx.lineJoin='round';
+ for(const kind of ['district','coverage','park','water','building','road','border','poi','metro']){
+  if(switches[kind]&&!switches[kind].checked)continue;
+  if((kind==='building'&&z<.21)||(kind==='poi'&&z<.23))continue;
+  for(const a of groups[kind==='border'?'district':kind]){
+   if(!inView(a))continue;
+   const color=config[kind]?.[1];
+   if(kind==='border'){ctx.strokeStyle='#213e50';ctx.lineWidth=1.5/z;ctx.stroke(a.path);continue}
+   if(kind==='road'){
+    const main=major.has(a.sub);if(!main&&z<.14)continue;
+    ctx.lineWidth=Math.min(11,main?Math.max(.85,z*9):Math.max(.65,z*5))/z;
+    ctx.strokeStyle='#ffffff';ctx.stroke(a.path);
+    if(a.name&&z>(main?.19:.45))labels.push(a)
+   }else if(!a.path){
+    ctx.fillStyle=color;ctx.beginPath();ctx.arc(a.x,a.y,(kind==='metro'?4.4:3.3)/z,0,7);ctx.fill();
+    ctx.strokeStyle='white';ctx.lineWidth=1.25/z;ctx.stroke();
+    if(kind==='metro'||z>.47)labels.push(a)
+   }else{
+    ctx.fillStyle=kind==='district'?'#f0e5cd':color;ctx.fill(a.path,'evenodd');
+    if(kind==='building'){ctx.lineWidth=.6/z;ctx.strokeStyle='#ac9d92';ctx.stroke(a.path)}
+    if(kind==='district'&&z<.17)labels.push(a)
+   }
+   if(kind!=='coverage')visible.push(a)
+  }
+ }
+ if(chosen?.route){
+  const [directName,,walkName,,direct,path]=chosen.route;
+  ctx.save();ctx.lineCap='round';
+  function trace(points,color,width,dashed){
+   ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));
+   ctx.setLineDash(dashed?[7/z,6/z]:[]);
+   ctx.lineWidth=(width+3)/z;ctx.strokeStyle='white';ctx.stroke();
+   ctx.lineWidth=width/z;ctx.strokeStyle=color;ctx.stroke();
+   ctx.setLineDash([]);ctx.beginPath();ctx.arc(...points.at(-1),6/z,0,Math.PI*2);
+   ctx.fillStyle=color;ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=2/z;ctx.stroke()
+  }
+  trace([[chosen.x,chosen.y],direct],'#ac3d1a',2.8,true);
+  if(path)trace(path,'#244cbb',4,false);
+  ctx.restore()
+ }
+ if(chosen){
+  const a=chosen;ctx.strokeStyle='#c12b53';ctx.lineWidth=3/z;
+  if(a.path)ctx.stroke(a.path);else{ctx.beginPath();ctx.arc(a.x,a.y,9/z,0,7);ctx.stroke()}
+ }
+ screen();const used=new Set();
+ if(chosen?.route){
+  const [directName,,walkName,,direct,path]=chosen.route;
+  label(chosen,chosen.name,13,'#862047',true);
+  if(path){const [x,y]=path.at(-1);label({x,y},walkName,14,'#244cbb',true);used.add(walkName)}
+  if(!used.has(directName))label({x:direct[0],y:direct[1]},directName,14,'#ac3d1a',true);
+  used.add(directName)
+ }
+ for(const kind of ['metro','district','poi','road'])for(const a of labels){
+  if(a.kind!==kind)continue;
+  if(kind==='metro'){
+   if(used.has(a.name)&&(z<.45||chosen?.route))continue;used.add(a.name);
+   label(a,a.name+(z>=.45&&a.addr?' · '+a.addr:''),z<.1?11:13,'#8e2718',true)
+  }else if(kind==='district')label(a,a.name.replace(' район',''),14,'#133d57',true,true);
+  else if(kind==='poi'&&!chosen?.route)label(a,a.name,12,'#632e72');
+  else if(kind==='poi')continue;
+  else if(!used.has(a.name)){label(a,a.name,11,'#4c6572',false,true);used.add(a.name)}
+ }
+ const scale=[10,20,50,100,200,500,1000,2000,5000].filter(n=>n*z<=120).pop()||10;
+ $('scale').textContent=scale>=1000?scale/1000+' км':scale+' м';$('scale').style.width=scale*z+'px'
+}
+function pick(x,y){
+ const mx=cx+(x-w/2)/z,my=cy-(y-h/2)/z;ctx.save();ctx.resetTransform();ctx.lineWidth=9/z;
+ const a=visible.slice().reverse().find(a=>{
+  if(!a.path)return Math.hypot(sx(a.x)-x,sy(a.y)-y)<8;
+  if(a.kind==='road')return ctx.isPointInStroke(a.path,mx,my);
+  return ctx.isPointInPath(a.path,mx,my,'evenodd')
+ });ctx.restore();select(a);schedule()
+}
+let drag=null;
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.offsetX,e.offsetY,cx,cy];$('matches').replaceChildren()};
+canvas.onpointermove=e=>{if(!drag)return;cx=drag[2]-(e.offsetX-drag[0])/z;cy=drag[3]+(e.offsetY-drag[1])/z;schedule()};
+canvas.onpointerup=e=>{if(drag&&Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<4)pick(e.offsetX,e.offsetY);drag=null};
+canvas.onpointercancel=()=>drag=null;
+canvas.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.32:1/1.32,e.offsetX,e.offsetY)};
+canvas.ondblclick=e=>zoom(2,e.offsetX,e.offsetY);
+$('plus').onclick=()=>zoom(1.65);$('minus').onclick=()=>zoom(1/1.65);$('home').onclick=home;
+$('q').oninput=search;$('q').onkeydown=e=>{if(e.key==='Escape')$('matches').replaceChildren();if(e.key==='Enter')$('matches').firstChild?.click()};
+async function start(){
+ initLayers();
+ const data=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
+ const stream=new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'));
+ const [features,routes]=await new Response(stream).json();
+ features.forEach(prepare);
+ for(const a of groups.poi)a.route=routes[a.key];
+ $('demo').onclick=()=>{
+  $('matches').replaceChildren();$('q').value='';switches.metro.checked=true;
+  focusOn(groups.poi.find(a=>a.key==='r3272566'))
+ };
+ for(const a of index){a.search=norm([a.name,a.addr,a.cat].join(' '));a.rank=['metro','poi','road','park','water','building'].indexOf(a.kind)}
+ for(const d of groups.district.sort((a,b)=>b.sub-a.sub)){
+  const btn=add($('districts'),'button',d.name.replace(' район',''));add(btn,'b',d.sub.replace('.',',')+' %');btn.onclick=()=>focusOn(d)
+ }
+ $('error').textContent='';resize();home();new ResizeObserver(resize).observe(canvas)
+}
+start().catch(e=>{$('error').textContent='Ошибка загрузки. Откройте файл в актуальной версии Edge, Chrome или Firefox. '+e.message});
+</script></html>
