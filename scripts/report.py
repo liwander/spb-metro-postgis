@@ -11,7 +11,7 @@ for alias, font in [("R", "DejaVuSans"), ("B", "DejaVuSans-Bold"), ("M", "DejaVu
     pdfmetrics.registerFont(TTFont(alias, f"/usr/share/fonts/truetype/dejavu/{font}.ttf"))
 c = canvas.Canvas("results/report.pdf", pagesize=A4)
 c.setTitle("Близость к метро в четырёх районах Санкт-Петербурга")
-c.setAuthor("Курсовой проект • СПбГУ")
+c.setAuthor("Метро Петербурга")
 W, H = A4
 L, R = 44, W - 44
 ink, teal, gray, pale = "#123148", "#006e70", "#496576", "#e7f4f1"
@@ -37,7 +37,7 @@ def para(y, value, size=10.3, x=L, width=R-L, leading=15, color=ink):
 
 def head(number, title):
     line(L, 39, "СПбГУ    /    ГЕОПРОСТРАНСТВЕННЫЕ БАЗЫ ДАННЫХ", 8.5, "B", teal)
-    line(R, 39, "КУРСОВОЙ ПРОЕКТ     •     2026", 8.5, "B", gray, True)
+    line(R, 39, "СНИМОК  OSM     •     2026", 8.5, "B", gray, True)
     box(L, 51, R-L, 1, ink)
     line(L, 88, title, 21, "B")
     box(L, 792, R-L, 0.6, gray)

@@ -1,5 +1,5 @@
 from collections.abc import Iterator
-from typing import Annotated
+from typing import Annotated, Literal
 
 import psycopg
 from fastapi import Depends, FastAPI, HTTPException, Path, Query, Request
@@ -43,12 +43,55 @@ class Museum(MapPoint):
     entrance_ref: str | None
 
 
+class TripLeg(BaseModel):
+    line_id: int
+    line_name: str
+    from_station: str
+    to_station: str
+    toward: str
+    stops: int
+
+
+class Trip(BaseModel):
+    transfers: int
+    stops: int
+    legs: list[TripLeg]
+
+
+class Place(BaseModel):
+    id: int
+    name: str
+    subtype: str
+    longitude: float
+    latitude: float
+    has_walk: bool
+
+
+class LineGeometry(BaseModel):
+    type: Literal["LineString"]
+    coordinates: list[tuple[float, float]]
+
+
+class AccessRoute(BaseModel):
+    entrance_id: int
+    entrance_ref: str | None
+    station: str | None
+    distance_m: int
+    geometry: LineGeometry
+
+
+class PlaceAccess(BaseModel):
+    id: int
+    name: str
+    straight: AccessRoute
+    walking: AccessRoute | None
+
+
 app = FastAPI(
     title="Метро Петербурга",
-    version="1.0.0",
+    version="1.1.0",
     description=(
-        "API для пассажиров. Найдите входы в метро, станции без пересадки "
-        "и музеи рядом со станцией. Расстояния указаны по прямой. "
+        "Входы в метро, поездки с пересадкой и пешие пути от городских объектов. "
         "Данные снимка от 19.12.2026 © [участники OpenStreetMap]"
         "(https://www.openstreetmap.org/copyright), ODbL 1.0."
     ),
@@ -67,6 +110,7 @@ def get_db() -> Iterator[psycopg.Connection]:
 
 Database = Annotated[psycopg.Connection, Depends(get_db)]
 StationId = Annotated[int, Path(ge=1, le=2**63 - 1, description="ID из списка станций")]
+PlaceId = Annotated[int, Path(ge=1, le=2**31 - 1, description="ID из /places")]
 Radius = Annotated[int, Query(ge=1, le=5000, description="Радиус поиска в метрах")]
 
 
@@ -134,3 +178,54 @@ def nearby_entrances(
 def museums(station_id: StationId, db: Database, radius_m: Radius = 500) -> list[Museum]:
     check_station(db, station_id)
     return db.execute(queries.MUSEUMS, {"station_id": station_id, "radius_m": radius_m}).fetchall()
+
+
+@app.get(
+    "/trips",
+    tags=["Метро"],
+    summary="Поездки между станциями",
+    description="До одной пересадки. Варианты отсортированы по числу пересадок и перегонов.",
+    responses={404: {"description": "Станция не найдена"}},
+)
+def trips(
+    db: Database,
+    from_station_id: Annotated[int, Query(ge=1, le=2**63 - 1, description="ID станции отправления")],
+    to_station_id: Annotated[int, Query(ge=1, le=2**63 - 1, description="ID станции назначения")],
+    limit: Annotated[int, Query(ge=1, le=20)] = 5,
+) -> list[Trip]:
+    check_station(db, from_station_id)
+    if from_station_id == to_station_id:
+        return []
+    check_station(db, to_station_id)
+    return db.execute(
+        queries.TRIPS, {"from_id": from_station_id, "to_id": to_station_id, "limit": limit}
+    ).fetchall()
+
+
+@app.get("/places", tags=["Город"], summary="Поиск городских объектов")
+def places(
+    db: Database,
+    name: Annotated[str, Query(max_length=100, description="Часть названия объекта")] = "",
+    subtype: Annotated[str, Query(max_length=50, description="Тип OSM, например museum или theatre")] = "",
+    limit: Annotated[int, Query(ge=1, le=100)] = 20,
+) -> list[Place]:
+    return db.execute(
+        queries.PLACES, {"name": name.strip(), "subtype": subtype.strip().lower(), "limit": limit}
+    ).fetchall()
+
+
+@app.get(
+    "/places/{place_id}/metro-access",
+    tags=["Город"],
+    summary="От объекта до метро по прямой и пешком",
+    description=(
+        "Сравнивает ближайший вход по прямой и вход в конце кратчайшего найденного маршрута. "
+        "Обе линии возвращаются в GeoJSON. Если пеший путь в базе отсутствует, walking равен null."
+    ),
+    responses={404: {"description": "Объект не найден"}},
+)
+def place_access(place_id: PlaceId, db: Database) -> PlaceAccess:
+    result = db.execute(queries.PLACE_ACCESS, {"place_id": place_id}).fetchone()
+    if result is None:
+        raise HTTPException(status_code=404, detail="Объект не найден")
+    return result
